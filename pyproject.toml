@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "llm-redteam-eval"
+version = "0.1.0"
+description = "A small, dependency-free harness for LLM red-teaming and safety evaluation"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Joshua Appiah Duah" }]
+keywords = ["llm", "red-teaming", "evaluation", "ai-safety", "jailbreak", "prompt-injection"]
+
+[project.scripts]
+llm-redteam-eval = "llm_redteam_eval.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
